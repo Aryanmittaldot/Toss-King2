@@ -1,0 +1,191 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2034369103789017');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2034369103789017&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOSS KING</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+background:url(logo.jpeg) center center/cover no-repeat;
+overflow:hidden;
+}
+
+.overlay{
+width:100%;
+height:100vh;
+backdrop-filter:blur(8px);
+background:rgba(0,0,0,0.45);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.container{
+max-width:600px;
+color:white;
+}
+
+.top-text{
+font-size:28px;
+margin-bottom:20px;
+text-shadow:0 0 10px black;
+}
+
+.title{
+font-size:72px;
+font-weight:bold;
+line-height:0.95;
+margin-bottom:30px;
+text-shadow:0 0 25px #b300ff;
+}
+
+.join-btn{
+display:inline-block;
+padding:20px 35px;
+background:linear-gradient(90deg,#4d00ff,#b300ff);
+color:white;
+text-decoration:none;
+font-size:24px;
+font-weight:bold;
+border-radius:18px;
+box-shadow:0 0 25px #8a2be2;
+animation:pulse 1.5s infinite;
+margin-bottom:35px;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.05);}
+100%{transform:scale(1);}
+}
+
+.count-text{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.circle{
+width:140px;
+height:140px;
+border-radius:50%;
+background:linear-gradient(180deg,#4d00ff,#001eff);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:60px;
+font-weight:bold;
+margin:auto;
+box-shadow:0 0 30px #4d00ff;
+}
+
+.bottom{
+margin-top:25px;
+font-size:22px;
+}
+
+@media(max-width:600px){
+
+.title{
+font-size:58px;
+}
+
+.top-text{
+font-size:22px;
+}
+
+.join-btn{
+font-size:20px;
+padding:18px 25px;
+}
+
+.circle{
+width:120px;
+height:120px;
+font-size:50px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="top-text">
+India No.1 Cricket Community
+</div>
+
+<div class="title">
+TOSS<br>KING
+</div>
+
+<a href=https://telegram.me/+UyPdisxZDCUyMDE1
+class="join-btn"
+onclick="fbq('track','Lead');">
+🚀 JOIN TELEGRAM CHANNEL
+</a>
+
+<div class="count-text">
+FREE JOINING ENDS IN...
+</div>
+
+<div class="circle" id="timer">
+21
+</div>
+
+<div class="bottom">
+Join The Original Toss King
+</div>
+
+</div>
+
+</div>
+
+<script>
+let count=21;
+
+setInterval(()=>{
+document.getElementById("timer").innerHTML=count;
+
+if(count<=1){
+count=21;
+}else{
+count--;
+}
+},1000);
+</script>
+
+</body>
+</html>
+```
